@@ -1,8 +1,10 @@
-# Compiled executables
-*.exe
-*.out
+
+# Compiled files
 *.o
 *.obj
+*.exe
+*.out
+/image_processor
 
 # CUDA compiled files
 *.cubin
@@ -17,9 +19,10 @@ bin/
 *.tmp
 *.log
 
-# Python cache
+# Python files
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 
 # IDE files
 .vscode/

@@ -1,0 +1,38 @@
+CUDA Image Processing Capstone
+--------------------------------
+Input image: input/my_img.jpg
+Image dimensions: 1920 x 1080
+
+Running performance tests...
+Saved: output/grayscale_cpu.png
+Saved: output/grayscale.jpg
+Saved: output/gaussian_blur_cpu.png
+Saved: output/blurred.jpg
+Saved: output/sobel_edges_cpu.png
+Saved: output/edges.jpg
+
+Performance Results
+
+Grayscale Conversion
+CPU time: 0.786215 ms
+GPU time: 2.72553 ms
+Speedup: 0.288463x
+Mean absolute difference: 9.64506e-07
+Maximum absolute difference: 1
+
+Gaussian Blur
+CPU time: 0.732725 ms
+GPU time: 1.69804 ms
+Speedup: 0.431512x
+Mean absolute difference: 0
+Maximum absolute difference: 0
+
+Sobel Edge Detection
+CPU time: 12.552 ms
+GPU time: 1.68029 ms
+Speedup: 7.47012x
+Mean absolute difference: 0
+Maximum absolute difference: 0
+
+All processing completed successfully!
+Performance data saved to results/performance.csv
